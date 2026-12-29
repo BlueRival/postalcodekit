@@ -56,7 +56,7 @@ describe('codeFiles', () => {
       expect.arrayContaining([
         '.github/scripts/metrics.mts',
         'lint/suppressions.mts',
-        'src/main.ts',
+        'src/parse.ts',
         'test/lint/suppressions.test.mts',
       ]),
     );

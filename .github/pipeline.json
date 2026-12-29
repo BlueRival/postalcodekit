@@ -1,0 +1,29 @@
+{
+  "version": "package.json",
+  "setup": "npm ci --ignore-scripts",
+  "check": ["npm run format:check", "npm run lint", "npm run typecheck"],
+  "test": {
+    "run": "npm test",
+    "on": [
+      {
+        "node": "26"
+      },
+      {
+        "node": "22.14.0"
+      },
+      {
+        "node": "22"
+      },
+      {
+        "node": "24.3.0"
+      },
+      {
+        "node": "24"
+      }
+    ]
+  },
+  "coverage": "coverage/lcov.info",
+  "codeql": ["javascript-typescript"],
+  "outside": ["sonarcloud", "socket"],
+  "testTimeMinutes": 6
+}
